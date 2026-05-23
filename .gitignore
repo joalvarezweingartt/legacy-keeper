@@ -1,0 +1,4 @@
+vendor/
+.cache/
+legacy-report.html
+calidad-report.html

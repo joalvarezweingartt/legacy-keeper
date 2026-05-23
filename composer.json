@@ -1,0 +1,9 @@
+{
+    "name": "joshua/legacy-keeper",
+    "description": "Toolkit para mantener y modernizar código PHP legacy",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "bin": ["legacy-keeper.php"]
+}
